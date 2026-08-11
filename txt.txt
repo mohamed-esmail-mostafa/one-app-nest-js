@@ -1,0 +1,7 @@
+nest g provider store-types/store-type.repository
+
+
+nest g class store-types/store-type.repository --no-spec
+
+
+nest g service categories/category-query
